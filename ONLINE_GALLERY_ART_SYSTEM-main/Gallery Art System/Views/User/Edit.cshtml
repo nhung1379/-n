@@ -1,0 +1,65 @@
+﻿@model Gallery_Art_System.Models.User
+@{
+    Layout = "AdminMaster";
+    ViewData["Title"] = "Chỉnh sửa người dùng";
+}
+
+<div class="container-fluid">
+    <h4>Chỉnh sửa <b>Người dùng (User)</b></h4>
+    <div class="card shadow-sm p-4">
+        <form asp-action="Edit" method="post">
+            <input type="hidden" asp-for="UserId" />
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Username" class="form-label">Tên đăng nhập</label>
+                    <input asp-for="Username" class="form-control" readonly />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Password" class="form-label">Mật khẩu mới (nếu muốn đổi)</label>
+                    <input asp-for="Password" type="password" class="form-control" placeholder="Nhập mật khẩu mới nếu muốn đổi" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FullName" class="form-label">Họ và tên</label>
+                    <input asp-for="FullName" class="form-control" />
+                </div>
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Gender" class="form-label">Giới tính</label>
+                    <select asp-for="Gender" class="form-select">
+                        <option>Nam</option>
+                        <option>Nữ</option>
+                        <option>Khác</option>
+                    </select>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Age" class="form-label">Tuổi</label>
+                    <input asp-for="Age" class="form-control" type="number" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Email" class="form-label">Email</label>
+                    <input asp-for="Email" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Phone" class="form-label">Số điện thoại</label>
+                    <input asp-for="Phone" class="form-control" />
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Address" class="form-label">Địa chỉ</label>
+                <input asp-for="Address" class="form-control" />
+            </div>
+
+            <div class="text-end">
+                <button type="submit" class="btn btn-primary"><i class="fa fa-save"></i> Cập nhật</button>
+                <a asp-action="Index" class="btn btn-secondary"><i class="fa fa-arrow-left"></i> Quay lại</a>
+            </div>
+        </form>
+    </div>
+</div>

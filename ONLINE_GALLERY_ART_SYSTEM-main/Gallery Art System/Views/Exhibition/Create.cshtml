@@ -1,0 +1,43 @@
+﻿@model Gallery_Art_System.Models.Exhibition
+@{
+    Layout = "AdminMaster";
+    ViewData["Title"] = "Thêm Triển lãm";
+}
+
+<div class="container mt-4">
+    <h4>Thêm mới Triển lãm</h4>
+    <form asp-action="Create" method="post" enctype="multipart/form-data">
+        <div class="form-group mb-3">
+            <label>Tên triển lãm</label>
+            <input asp-for="Name" class="form-control" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Địa điểm</label>
+            <input asp-for="Location" class="form-control" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Ngày bắt đầu</label>
+            <input asp-for="StartDate" type="date" class="form-control" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Ngày kết thúc</label>
+            <input asp-for="EndDate" type="date" class="form-control" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Hình ảnh</label>
+            <input type="file" name="ImageFile" class="form-control" accept="image/*" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Mô tả</label>
+            <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success">Lưu</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>

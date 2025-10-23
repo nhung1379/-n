@@ -1,0 +1,33 @@
+﻿@model Gallery_Art_System.Models.Contact
+@{
+    Layout = "AdminMaster";
+    ViewData["Title"] = "Thêm Liên hệ";
+}
+
+<div class="container mt-4">
+    <h4>Thêm mới Liên hệ</h4>
+    <form asp-action="Create" method="post">
+        <div class="form-group mb-3">
+            <label>Tên người liên hệ</label>
+            <input asp-for="Name" class="form-control" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Email</label>
+            <input asp-for="Email" type="email" class="form-control" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Chủ đề</label>
+            <input asp-for="Subject" class="form-control" />
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Nội dung tin nhắn</label>
+            <textarea asp-for="Message" class="form-control" rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success">Lưu</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>

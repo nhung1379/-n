@@ -1,0 +1,2377 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Gallery Art System.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Gallery Art System.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\.htaccess",
+      "PackagePath": "staticwebassets\\ckeditor\\.htaccess"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\CHANGES.html",
+      "PackagePath": "staticwebassets\\ckeditor\\CHANGES.html"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\INSTALL.html",
+      "PackagePath": "staticwebassets\\ckeditor\\INSTALL.html"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\LICENSE.html",
+      "PackagePath": "staticwebassets\\ckeditor\\LICENSE.html"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\adapters\\jquery.js",
+      "PackagePath": "staticwebassets\\ckeditor\\adapters\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor.asp",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor.asp"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor.js",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor.pack",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor.pack"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor.php",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor.php"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor_basic.js",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor_basic.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor_basic_source.js",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor_basic_source.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor_php4.php",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor_php4.php"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor_php5.php",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor_php5.php"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\ckeditor_source.js",
+      "PackagePath": "staticwebassets\\ckeditor\\ckeditor_source.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\config.js",
+      "PackagePath": "staticwebassets\\ckeditor\\config.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\contents.css",
+      "PackagePath": "staticwebassets\\ckeditor\\contents.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\images\\spacer.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\images\\spacer.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\_languages.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\_languages.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\_translationstatus.txt",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\_translationstatus.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\af.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\af.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ar.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ar.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\bg.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\bg.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\bn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\bn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\bs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\bs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ca.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ca.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\cs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\cy.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\cy.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\da.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\da.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\de.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\el.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\el.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\en-au.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\en-au.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\en-ca.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\en-ca.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\en-gb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\en-gb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\en.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\en.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\eo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\eo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\es.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\es.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\et.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\et.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\eu.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\eu.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\fa.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\fi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\fi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\fo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\fo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\fr-ca.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\fr-ca.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\fr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\gl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\gl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\gu.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\gu.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\he.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\he.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\hi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\hi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\hr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\hr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\hu.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\hu.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\is.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\is.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\it.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ja.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ja.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ka.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ka.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\km.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\km.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ko.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ko.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\lt.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\lt.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\lv.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\lv.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\mk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\mk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\mn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\mn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ms.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ms.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\nb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\nb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\nl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\no.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\pl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\pl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\pt-br.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\pt-br.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\pt.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\pt.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ro.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ro.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ru.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ru.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\sk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\sk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\sl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\sl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\sr-latn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\sr-latn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\sr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\sr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\sv.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\sv.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\th.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\th.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\tr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\ug.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\ug.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\uk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\uk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\vi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\vi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\zh-cn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\zh-cn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\lang\\zh.js",
+      "PackagePath": "staticwebassets\\ckeditor\\lang\\zh.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\dialogs\\a11yhelp.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\dialogs\\a11yhelp.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\_translationstatus.txt",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\_translationstatus.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\cs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\cy.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\cy.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\da.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\da.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\de.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\el.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\el.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\en.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\en.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\eo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\eo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\fa.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\fi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\fi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\fr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\gu.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\gu.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\he.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\he.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\it.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\mk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\mk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\nb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\nb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\nl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\no.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\tr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\ug.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\ug.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\vi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\vi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\a11yhelp\\lang\\zh-cn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\a11yhelp\\lang\\zh-cn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\about\\dialogs\\about.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\about\\dialogs\\about.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\about\\dialogs\\logo_ckeditor.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\about\\dialogs\\logo_ckeditor.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\adobeair\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\adobeair\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\ajax\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\ajax\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\autogrow\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\autogrow\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\bbcode\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\bbcode\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\clipboard\\dialogs\\paste.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\clipboard\\dialogs\\paste.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\colordialog\\dialogs\\colordialog.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\colordialog\\dialogs\\colordialog.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\_translationstatus.txt",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\_translationstatus.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\bg.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\bg.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\cs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\cy.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\cy.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\da.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\da.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\de.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\el.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\el.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\en.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\en.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\eo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\eo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\et.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\et.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\fa.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\fi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\fi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\fr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\gu.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\gu.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\he.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\he.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\hr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\hr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\it.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\nb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\nb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\nl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\no.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\pl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\pl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\tr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\ug.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\ug.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\uk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\uk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\vi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\vi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\lang\\zh-cn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\lang\\zh-cn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\devtools\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\devtools\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\dialog\\dialogDefinition.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\dialog\\dialogDefinition.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\div\\dialogs\\div.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\div\\dialogs\\div.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\docprops\\dialogs\\docprops.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\docprops\\dialogs\\docprops.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\docprops\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\docprops\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\find\\dialogs\\find.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\find\\dialogs\\find.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\flash\\dialogs\\flash.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\flash\\dialogs\\flash.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\flash\\images\\placeholder.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\flash\\images\\placeholder.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\button.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\button.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\checkbox.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\checkbox.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\form.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\form.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\hiddenfield.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\hiddenfield.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\radio.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\radio.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\select.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\select.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\textarea.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\textarea.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\dialogs\\textfield.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\dialogs\\textfield.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\forms\\images\\hiddenfield.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\forms\\images\\hiddenfield.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\iframe\\dialogs\\iframe.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\iframe\\dialogs\\iframe.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\iframe\\images\\placeholder.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\iframe\\images\\placeholder.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\iframedialog\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\iframedialog\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\image\\dialogs\\image.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\image\\dialogs\\image.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\link\\dialogs\\anchor.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\link\\dialogs\\anchor.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\link\\dialogs\\link.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\link\\dialogs\\link.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\link\\images\\anchor.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\link\\images\\anchor.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\liststyle\\dialogs\\liststyle.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\liststyle\\dialogs\\liststyle.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\pagebreak\\images\\pagebreak.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\pagebreak\\images\\pagebreak.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\pastefromword\\filter\\default.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\pastefromword\\filter\\default.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\pastetext\\dialogs\\pastetext.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\pastetext\\dialogs\\pastetext.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\dialogs\\placeholder.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\dialogs\\placeholder.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\_translationstatus.txt",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\_translationstatus.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\bg.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\bg.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\cs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\cy.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\cy.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\da.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\da.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\de.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\el.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\el.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\en.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\en.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\eo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\eo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\et.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\et.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\fa.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\fi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\fi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\fr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\he.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\he.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\hr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\hr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\it.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\nb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\nb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\nl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\no.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\pl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\pl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\tr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\ug.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\ug.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\uk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\uk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\vi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\vi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\lang\\zh-cn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\lang\\zh-cn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\placeholder.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\placeholder.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\placeholder\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\placeholder\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\scayt\\dialogs\\options.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\scayt\\dialogs\\options.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\scayt\\dialogs\\toolbar.css",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\scayt\\dialogs\\toolbar.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_address.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_address.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_blockquote.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_blockquote.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_div.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_div.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_h1.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_h1.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_h2.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_h2.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_h3.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_h3.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_h4.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_h4.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_h5.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_h5.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_h6.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_h6.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_p.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_p.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\showblocks\\images\\block_pre.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\showblocks\\images\\block_pre.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\dialogs\\smiley.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\dialogs\\smiley.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\angel_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\angel_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\angry_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\angry_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\broken_heart.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\broken_heart.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\confused_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\confused_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\cry_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\cry_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\devil_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\devil_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\embaressed_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\embaressed_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\envelope.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\envelope.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\heart.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\heart.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\kiss.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\kiss.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\lightbulb.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\lightbulb.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\omg_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\omg_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\regular_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\regular_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\sad_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\sad_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\shades_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\shades_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\teeth_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\teeth_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\thumbs_down.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\thumbs_down.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\thumbs_up.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\thumbs_up.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\tounge_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\tounge_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\whatchutalkingabout_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\whatchutalkingabout_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\smiley\\images\\wink_smile.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\smiley\\images\\wink_smile.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\dialogs\\specialchar.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\dialogs\\specialchar.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\_translationstatus.txt",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\_translationstatus.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\cs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\cy.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\cy.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\de.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\en.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\en.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\eo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\eo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\et.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\et.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\fa.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\fi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\fi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\fr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\hr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\hr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\it.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\nb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\nb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\nl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\no.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\tr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\ug.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\ug.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\specialchar\\lang\\zh-cn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\specialchar\\lang\\zh-cn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\styles\\styles\\default.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\styles\\styles\\default.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\stylesheetparser\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\stylesheetparser\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\table\\dialogs\\table.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\table\\dialogs\\table.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\tableresize\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\tableresize\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\tabletools\\dialogs\\tableCell.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\tabletools\\dialogs\\tableCell.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\templates\\dialogs\\templates.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\templates\\dialogs\\templates.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\templates\\templates\\default.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\templates\\templates\\default.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\templates\\templates\\images\\template1.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\templates\\templates\\images\\template1.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\templates\\templates\\images\\template2.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\templates\\templates\\images\\template2.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\templates\\templates\\images\\template3.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\templates\\templates\\images\\template3.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\dialogs\\uicolor.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\dialogs\\uicolor.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\_translationstatus.txt",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\_translationstatus.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\bg.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\bg.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\cs.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\cy.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\cy.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\da.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\da.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\de.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\el.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\el.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\en.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\en.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\eo.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\eo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\et.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\et.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\fa.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\fi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\fi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\fr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\he.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\he.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\hr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\hr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\it.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\mk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\mk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\nb.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\nb.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\nl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\no.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\pl.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\pl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\tr.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\ug.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\ug.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\uk.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\uk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\vi.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\vi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\lang\\zh-cn.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\lang\\zh-cn.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\uicolor.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\uicolor.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\yui\\assets\\hue_bg.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\yui\\assets\\hue_bg.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\yui\\assets\\hue_thumb.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\yui\\assets\\hue_thumb.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\yui\\assets\\picker_mask.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\yui\\assets\\picker_mask.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\yui\\assets\\picker_thumb.png",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\yui\\assets\\picker_thumb.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\yui\\assets\\yui.css",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\yui\\assets\\yui.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\uicolor\\yui\\yui.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\uicolor\\yui\\yui.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\wsc\\dialogs\\ciframe.html",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\wsc\\dialogs\\ciframe.html"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\wsc\\dialogs\\tmpFrameset.html",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\wsc\\dialogs\\tmpFrameset.html"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\wsc\\dialogs\\wsc.css",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\wsc\\dialogs\\wsc.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\wsc\\dialogs\\wsc.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\wsc\\dialogs\\wsc.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\plugins\\xml\\plugin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\plugins\\xml\\plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\dialog.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\dialog.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\editor.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\editor.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\icons.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\icons.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\icons_rtl.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\icons_rtl.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\dialog_sides.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\dialog_sides.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\dialog_sides.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\dialog_sides.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\dialog_sides_rtl.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\dialog_sides_rtl.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\mini.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\mini.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\noimage.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\noimage.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\sprites.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\sprites.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\sprites_ie6.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\sprites_ie6.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\images\\toolbar_start.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\images\\toolbar_start.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\skin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\skin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\kama\\templates.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\kama\\templates.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\dialog.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\dialog.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\editor.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\editor.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\icons.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\icons.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\icons_rtl.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\icons_rtl.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\dialog_sides.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\dialog_sides.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\dialog_sides.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\dialog_sides.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\dialog_sides_rtl.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\dialog_sides_rtl.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\mini.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\mini.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\noimage.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\noimage.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\sprites.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\sprites.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\images\\sprites_ie6.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\images\\sprites_ie6.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\skin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\skin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\office2003\\templates.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\office2003\\templates.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\dialog.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\dialog.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\editor.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\editor.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\icons.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\icons.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\icons_rtl.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\icons_rtl.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\dialog_sides.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\dialog_sides.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\dialog_sides.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\dialog_sides.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\dialog_sides_rtl.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\dialog_sides_rtl.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\mini.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\mini.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\noimage.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\noimage.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\sprites.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\sprites.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\sprites_ie6.png",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\sprites_ie6.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\images\\toolbar_start.gif",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\images\\toolbar_start.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\skin.js",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\skin.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\skins\\v2\\templates.css",
+      "PackagePath": "staticwebassets\\ckeditor\\skins\\v2\\templates.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\ckeditor\\themes\\default\\theme.js",
+      "PackagePath": "staticwebassets\\ckeditor\\themes\\default\\theme.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\css\\css_admin.css",
+      "PackagePath": "staticwebassets\\css\\css_admin.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\css\\login.css",
+      "PackagePath": "staticwebassets\\css\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\css\\logon.css",
+      "PackagePath": "staticwebassets\\css\\logon.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\LICENSE",
+      "PackagePath": "staticwebassets\\elfinder-material-theme"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\css\\theme-gray.css",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\css\\theme-gray.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\css\\theme-gray.min.css",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\css\\theme-gray.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\css\\theme-light.css",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\css\\theme-light.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\css\\theme-light.min.css",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\css\\theme-light.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\css\\theme.css",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\css\\theme.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\css\\theme.min.css",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\css\\theme.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\icons\\material.eot",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\icons\\material.eot"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\icons\\material.svg",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\icons\\material.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\icons\\material.ttf",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\icons\\material.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\icons\\material.woff",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\icons\\material.woff"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\icons\\material.woff2",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\icons\\material.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\images\\icons-big.svg",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\images\\icons-big.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\images\\icons-small.svg",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\images\\icons-small.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\Material\\images\\loading.svg",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\Material\\images\\loading.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\README.md",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\README.md"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\manifests\\material-default.json",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\manifests\\material-default.json"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\manifests\\material-gray.json",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\manifests\\material-gray.json"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\manifests\\material-light.json",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\manifests\\material-light.json"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder-material-theme\\package.json",
+      "PackagePath": "staticwebassets\\elfinder-material-theme\\package.json"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\css\\elfinder.full.css",
+      "PackagePath": "staticwebassets\\elfinder\\css\\elfinder.full.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\css\\elfinder.full.min.css",
+      "PackagePath": "staticwebassets\\elfinder\\css\\elfinder.full.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\css\\elfinder.min.css",
+      "PackagePath": "staticwebassets\\elfinder\\css\\elfinder.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\css\\theme.css",
+      "PackagePath": "staticwebassets\\elfinder\\css\\theme.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\css\\theme.min.css",
+      "PackagePath": "staticwebassets\\elfinder\\css\\theme.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\arrows-active.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\arrows-active.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\arrows-normal.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\arrows-normal.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\crop.gif",
+      "PackagePath": "staticwebassets\\elfinder\\img\\crop.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\dialogs.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\dialogs.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_aceeditor.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_aceeditor.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_ckeditor.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_ckeditor.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_ckeditor5.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_ckeditor5.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_codemirror.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_codemirror.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_creativecloud.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_creativecloud.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_onlineconvert.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_onlineconvert.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_pixlreditor.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_pixlreditor.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_pixlrexpress.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_pixlrexpress.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_simplemde.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_simplemde.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_tinymce.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_tinymce.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_tuiimgedit.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_tuiimgedit.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\edit_zohooffice.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\edit_zohooffice.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\editor-icons.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\editor-icons.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\icons-big.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\icons-big.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\icons-big.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\icons-big.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\icons-small.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\icons-small.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\logo.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\progress.gif",
+      "PackagePath": "staticwebassets\\elfinder\\img\\progress.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\quicklook-bg.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\quicklook-bg.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\quicklook-icons.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\quicklook-icons.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\resize.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\resize.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\spinner-mini.gif",
+      "PackagePath": "staticwebassets\\elfinder\\img\\spinner-mini.gif"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\toolbar.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\toolbar.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\trashmesh.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\trashmesh.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\tui-icon-a.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\tui-icon-a.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\tui-icon-b.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\tui-icon-b.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\tui-icon-c.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\tui-icon-c.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\tui-icon-d.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\tui-icon-d.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\ui-icons_ffffff_256x240.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\ui-icons_ffffff_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_box.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_box.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_box.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_box.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_dropbox.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_dropbox.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_dropbox.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_dropbox.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_ftp.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_ftp.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_ftp.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_ftp.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_googledrive.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_googledrive.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_googledrive.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_googledrive.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_local.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_local.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_local.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_local.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_network.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_network.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_network.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_network.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_onedrive.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_onedrive.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_onedrive.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_onedrive.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_sql.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_sql.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_sql.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_sql.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_trash.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_trash.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_trash.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_trash.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_zip.png",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_zip.png"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\img\\volume_icon_zip.svg",
+      "PackagePath": "staticwebassets\\elfinder\\img\\volume_icon_zip.svg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\elfinder.full.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\elfinder.full.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\elfinder.full.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\elfinder.full.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\elfinder.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\elfinder.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\extras\\editors.default.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\extras\\editors.default.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\extras\\editors.default.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\extras\\editors.default.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\extras\\quicklook.googledocs.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\extras\\quicklook.googledocs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\extras\\quicklook.googledocs.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\extras\\quicklook.googledocs.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.LANG.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.LANG.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.LANG.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.LANG.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ar.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ar.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ar.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ar.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.bg.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.bg.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.bg.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.bg.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ca.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ca.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ca.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ca.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.cs.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.cs.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.cs.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.cs.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.da.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.da.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.da.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.da.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.de.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.de.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.de.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.de.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.el.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.el.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.el.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.el.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.es.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.es.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.es.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.es.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fa.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fa.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fa.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fa.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fallback.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fallback.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fallback.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fallback.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fo.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fo.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fo.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fr.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fr.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fr.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fr_CA.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fr_CA.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.fr_CA.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.fr_CA.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.he.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.he.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.he.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.he.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.hr.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.hr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.hr.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.hr.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.hu.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.hu.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.hu.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.hu.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.id.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.id.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.id.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.id.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.it.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.it.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.it.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.it.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ja.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ja.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ja.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ja.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ko.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ko.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ko.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ko.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.nl.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.nl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.nl.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.nl.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.no.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.no.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.no.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.no.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.pl.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.pl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.pl.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.pl.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.pt_BR.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.pt_BR.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.pt_BR.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.pt_BR.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ro.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ro.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ro.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ro.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ru.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ru.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ru.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ru.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.si.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.si.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.si.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.si.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sk.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sk.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sk.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sl.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sl.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sl.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sl.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sr.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sr.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sr.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sv.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sv.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.sv.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.sv.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.tr.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.tr.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.tr.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.tr.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ug_CN.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ug_CN.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.ug_CN.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.ug_CN.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.uk.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.uk.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.uk.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.uk.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.vi.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.vi.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.vi.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.vi.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.zh_CN.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.zh_CN.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.zh_CN.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.zh_CN.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.zh_TW.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.zh_TW.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\elfinder.zh_TW.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\elfinder.zh_TW.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\cs.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\cs.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\de.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\en.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\en.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\es.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\es.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\ja.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\ja.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\ko.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\ko.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\pl.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\pl.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\ru.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\ru.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\sk.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\sk.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\tr.html.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\i18n\\help\\tr.html.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\proxy\\elFinderSupportVer1.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\proxy\\elFinderSupportVer1.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\proxy\\elFinderSupportVer1.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\proxy\\elFinderSupportVer1.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\worker\\calcfilehash.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\worker\\calcfilehash.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\worker\\calcfilehash.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\worker\\calcfilehash.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\worker\\quicklook.tiff.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\worker\\quicklook.tiff.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\worker\\quicklook.tiff.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\worker\\quicklook.tiff.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\worker\\quicklook.unzip.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\worker\\quicklook.unzip.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\worker\\quicklook.unzip.min.js",
+      "PackagePath": "staticwebassets\\elfinder\\js\\worker\\quicklook.unzip.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\files\\469038087_122185081544168215_3942261540789633529_n.jpg",
+      "PackagePath": "staticwebassets\\files\\469038087_122185081544168215_3942261540789633529_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\images\\exhibitions\\12c8478f-825d-46ca-8a86-70cbb0e79d2d.jpg",
+      "PackagePath": "staticwebassets\\images\\exhibitions\\12c8478f-825d-46ca-8a86-70cbb0e79d2d.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\images\\exhibitions\\3e657450-a766-47c9-a957-e4763a49c9f9.jpg",
+      "PackagePath": "staticwebassets\\images\\exhibitions\\3e657450-a766-47c9-a957-e4763a49c9f9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\images\\exhibitions\\4a5d9353-addd-4a0a-8641-abbd053b8260.jpg",
+      "PackagePath": "staticwebassets\\images\\exhibitions\\4a5d9353-addd-4a0a-8641-abbd053b8260.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\images\\exhibitions\\715fe92a-f259-4dd2-a982-655cb0a93512.jpg",
+      "PackagePath": "staticwebassets\\images\\exhibitions\\715fe92a-f259-4dd2-a982-655cb0a93512.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\images\\exhibitions\\ec01ed3e-a4bd-4106-aa0f-024c520ac35a.webp",
+      "PackagePath": "staticwebassets\\images\\exhibitions\\ec01ed3e-a4bd-4106-aa0f-024c520ac35a.webp"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\images\\left-img.jpg",
+      "PackagePath": "staticwebassets\\images\\left-img.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Gallery Art System.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Gallery Art System.props",
+      "PackagePath": "build\\Gallery Art System.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Gallery Art System.props",
+      "PackagePath": "buildMultiTargeting\\Gallery Art System.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Gallery Art System.props",
+      "PackagePath": "buildTransitive\\Gallery Art System.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

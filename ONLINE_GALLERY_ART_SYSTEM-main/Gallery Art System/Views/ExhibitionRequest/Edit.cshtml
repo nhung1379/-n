@@ -1,0 +1,39 @@
+﻿@model Gallery_Art_System.Models.ExhibitionRequest
+@{
+    Layout = "AdminMaster";
+    ViewData["Title"] = "Chỉnh sửa Yêu cầu Trưng bày";
+}
+
+<div class="container mt-4">
+    <h4>Chỉnh sửa Yêu cầu Trưng bày</h4>
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="RequestId" />
+
+        <div class="form-group mb-3">
+            <label>Người gửi</label>
+            <select asp-for="UserId" class="form-control" asp-items="@(new SelectList(ViewBag.Users, "UserId", "FullName"))"></select>
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Tác phẩm</label>
+            <select asp-for="ArtworkId" class="form-control" asp-items="@(new SelectList(ViewBag.Artworks, "ArtworkId", "Title"))"></select>
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Triển lãm</label>
+            <select asp-for="ExhibitionId" class="form-control" asp-items="@(new SelectList(ViewBag.Exhibitions, "ExhibitionId", "Name"))"></select>
+        </div>
+
+        <div class="form-group mb-3">
+            <label>Trạng thái</label>
+            <select asp-for="Status" class="form-control">
+                <option value="Pending">Chờ duyệt</option>
+                <option value="Approved">Đã duyệt</option>
+                <option value="Rejected">Từ chối</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Cập nhật</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>

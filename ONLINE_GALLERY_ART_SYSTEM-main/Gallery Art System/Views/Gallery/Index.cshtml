@@ -1,0 +1,64 @@
+﻿@using X.PagedList.Mvc.Core
+@model X.PagedList.IPagedList<Gallery_Art_System.Models.Gallery>
+
+@{
+    Layout = "AdminMaster";
+    ViewData["Title"] = "Quản lý Gallery";
+}
+
+<div class="container-fluid">
+    <h4>Quản Lí <b>Gallery</b></h4>
+    <div class="table-wrapper" style="text-align:center;">
+        <div class="table-title">
+            <div class="row">
+                <div class="col-sm-6"></div>
+                <div class="col-sm-6 text-end">
+                    <a asp-controller="Gallery" asp-action="Create" class="btn btn-success">
+                        <i class="material-icons">&#xE147;</i> <span>Thêm mới</span>
+                    </a>
+                    <a asp-controller="Gallery" asp-action="Index" class="btn btn-primary">
+                        <i class="fa-solid fa-arrows-rotate"></i> <span>Làm mới</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <table class="table table-hover table-bordered">
+            <thead class="table-success">
+                <tr>
+                    <th>Tên Gallery</th>
+                    <th>Người dùng</th>
+                    <th>Mô tả</th>
+                    <th>Ngày tạo</th>
+                    <th>Chức năng</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var g in Model)
+                {
+                    <tr>
+                        <td>@g.Name</td>
+                        <td>@g.User?.Username</td>
+                        <td>@g.Description</td>
+                        <td>@g.CreatedAt?.ToString("dd/MM/yyyy")</td>
+                        <td>
+                            <a asp-controller="Gallery" asp-action="Edit" asp-route-id="@g.GalleryId" class="edit" title="Chỉnh sửa">
+                                <i class="material-icons">&#xE254;</i>
+                            </a>
+                            <a asp-controller="Gallery" asp-action="Delete" asp-route-id="@g.GalleryId" class="delete"
+                               onclick="return confirm('Bạn có chắc muốn xóa không?');" title="Xóa">
+                                <i class="material-icons">&#xE872;</i>
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="clearfix">
+            <ul class="pagination">
+                @Html.PagedListPager(Model, page => Url.Action("Index", new { pageNumber = page }))
+            </ul>
+        </div>
+    </div>
+</div>

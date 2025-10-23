@@ -1,0 +1,670 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\galleryartwork\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\galleryartwork\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\galleryartwork\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\galleryartwork\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\galleryartwork\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\galleryartwork\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\galleryartworkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\galleryartworkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\gallerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\gallerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\shared\\adminmaster.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\shared\\adminmaster.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\exhibitioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\exhibitioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\galleryartwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\galleryartwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\gallery\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\gallery\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\gallery\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\gallery\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\gallery\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\gallery\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\exhibition\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\exhibition\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\exhibitionrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\exhibitionrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\exhibition\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\exhibition\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\exhibition\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\exhibition\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\filemanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\filemanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\artwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\artwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\controllers\\logoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\controllers\\logoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\exhibition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\exhibition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\exhibitionrequest\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\exhibitionrequest\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\exhibitionrequest\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\exhibitionrequest\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\exhibitionrequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\exhibitionrequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\contact\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\contact\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\contact\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\contact\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|c:\\users\\nhungduong1506\\source\\repos\\online_gallery_art_system-main\\online_gallery_art_system-main\\gallery art system\\models\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2F62B9-767E-46B4-8280-22B8959EA655}|Gallery Art System\\Gallery Art System.csproj|solutionrelative:gallery art system\\models\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\GalleryArtwork\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\GalleryArtwork\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\GalleryArtwork\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\GalleryArtwork\\Index.cshtml",
+              "ViewState": "AQIAABYAAAAAAAAAAADwvzwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T09:31:53.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GalleryArtworkController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\GalleryArtworkController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\GalleryArtworkController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\GalleryArtworkController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\GalleryArtworkController.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAUwGAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:42:40.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExhibitionController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\ExhibitionController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\ExhibitionController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\ExhibitionController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\ExhibitionController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:36:25.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GalleryArtwork.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\GalleryArtwork.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\GalleryArtwork.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\GalleryArtwork.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\GalleryArtwork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:26:21.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\GalleryArtwork\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\GalleryArtwork\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\GalleryArtwork\\Edit.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\GalleryArtwork\\Edit.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAiwCkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T09:32:48.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\GalleryArtwork\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\GalleryArtwork\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\GalleryArtwork\\Create.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\GalleryArtwork\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T09:32:23.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminMaster.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Shared\\AdminMaster.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Shared\\AdminMaster.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Shared\\AdminMaster.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Shared\\AdminMaster.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAAD0AAABdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T00:30:44.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Exhibition\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Exhibition\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Exhibition\\Create.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Exhibition\\Create.cshtml",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAACsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T00:29:27.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GalleryController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\GalleryController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\GalleryController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\GalleryController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\GalleryController.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAADwv2oAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:22:46.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Gallery\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Gallery\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Gallery\\Create.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Gallery\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:24:41.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:06:35.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Gallery\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Gallery\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Gallery\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Gallery\\Index.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAiwEAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:24:13.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Gallery\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Gallery\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Gallery\\Edit.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Gallery\\Edit.cshtml",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAiwDIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:25:13.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExhibitionRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\ExhibitionRequestController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\ExhibitionRequestController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\ExhibitionRequestController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\ExhibitionRequestController.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAowBQAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:09:25.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Gallery.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Gallery.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\Gallery.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Gallery.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\Gallery.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:27:05.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Exhibition\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Exhibition\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Exhibition\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Exhibition\\Index.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAADwv0AAAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T00:29:13.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Exhibition\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Exhibition\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Exhibition\\Edit.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Exhibition\\Edit.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAADYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T00:29:46.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\ContactController.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAAAEgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:38:32.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AQIAACUAAAAAAAAAAAAiwDMAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T03:32:55.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:48:35.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\User\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\User\\Edit.cshtml",
+              "ViewState": "AQIAABwAAAAAAAAAAAAiwEEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:53:26.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FileManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\FileManagerController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\FileManagerController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\FileManagerController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\FileManagerController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:09:26.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\AdminController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAA1wBgAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:59:47.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\User\\Index.cshtml",
+              "ViewState": "AQIAACIAAAAAAAAAAADwv0gAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:50:21.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\User\\Create.cshtml",
+              "ViewState": "AQIAABoAAAAAAAAAAADwv0AAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:50:44.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Admin.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\Admin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAgwA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:58:14.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\User.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:00:48.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Artwork.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Artwork.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\Artwork.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Artwork.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\Artwork.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:00:46.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LogonController.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\LogonController.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Controllers\\LogonController.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Controllers\\LogonController.cs",
+              "RelativeToolTip": "Gallery Art System\\Controllers\\LogonController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:38:24.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\appsettings.json",
+              "RelativeDocumentMoniker": "Gallery Art System\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\appsettings.json",
+              "RelativeToolTip": "Gallery Art System\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAACtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T02:33:52.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Exhibition.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Exhibition.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\Exhibition.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Exhibition.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\Exhibition.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:34:00.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\ExhibitionRequest\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\ExhibitionRequest\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\ExhibitionRequest\\Edit.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\ExhibitionRequest\\Edit.cshtml",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAiwCcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:11:05.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\ExhibitionRequest\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\ExhibitionRequest\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\ExhibitionRequest\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\ExhibitionRequest\\Index.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAiwE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:10:29.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\ExhibitionRequest\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\ExhibitionRequest\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\ExhibitionRequest\\Create.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\ExhibitionRequest\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAiwCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T02:11:59.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Contact\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Contact\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Contact\\Create.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Contact\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvyEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T01:00:28.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Contact\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Contact\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Contact\\Edit.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Contact\\Edit.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAiwCgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T01:55:27.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Contact.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\Contact.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:02:59.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "de.html.js",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js",
+              "RelativeDocumentMoniker": "Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js",
+              "RelativeToolTip": "Gallery Art System\\wwwroot\\elfinder\\js\\i18n\\help\\de.html.js",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAAwAAACjAQAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-23T00:35:11.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Config.cs",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Config.cs",
+              "RelativeDocumentMoniker": "Gallery Art System\\Models\\Config.cs",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Models\\Config.cs",
+              "RelativeToolTip": "Gallery Art System\\Models\\Config.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:58:30.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gallery Art System\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nhungduong1506\\source\\repos\\ONLINE_GALLERY_ART_SYSTEM-main\\ONLINE_GALLERY_ART_SYSTEM-main\\Gallery Art System\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Gallery Art System\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AQIAAC8AAAAAAAAAAADwv1UAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T03:33:01.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

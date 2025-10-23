@@ -1,0 +1,72 @@
+﻿@using X.PagedList.Mvc.Core
+@model X.PagedList.IPagedList<Gallery_Art_System.Models.User>
+@{
+    Layout = "AdminMaster";
+    ViewData["Title"] = "Quản lý Người dùng";
+}
+
+<div class="container-fluid">
+    <h4>Quản Lí <b>Người dùng (User)</b></h4>
+    <div class="table-wrapper" style="text-align:center;">
+        <div class="table-title">
+            <div class="row">
+                <div class="col-sm-6">
+                    <form method="get" asp-action="Index">
+                        <input type="text" name="FullName" value="@ViewBag.FullName" placeholder="Tìm theo tên..." class="form-control" style="width:70%; display:inline-block" />
+                        <button type="submit" class="btn btn-primary">Tìm</button>
+                    </form>
+                </div>
+                <div class="col-sm-6 text-end">
+                    <a asp-action="Create" class="btn btn-success">
+                        <i class="material-icons">&#xE147;</i> <span>Thêm mới</span>
+                    </a>
+                    <a asp-action="Index" class="btn btn-primary">
+                        <i class="fa-solid fa-arrows-rotate"></i> <span>Làm mới</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <table class="table table-bordered table-hover">
+            <thead class="table-success">
+                <tr>
+                    <th>Họ tên</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Giới tính</th>
+                    <th>Tuổi</th>
+                    <th>Điện thoại</th>
+                    <th>Địa chỉ</th>
+                    <th>Ngày tạo</th>
+                    <th>Chức năng</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var u in Model)
+                {
+                    <tr>
+                        <td>@u.FullName</td>
+                        <td>@u.Username</td>
+                        <td>@u.Email</td>
+                        <td>@u.Gender</td>
+                        <td>@u.Age</td>
+                        <td>@u.Phone</td>
+                        <td>@u.Address</td>
+                        <td>@u.CreatedAt?.ToString("dd/MM/yyyy")</td>
+                        <td>
+                            <a asp-action="Edit" asp-route-id="@u.UserId" class="edit"><i class="material-icons" title="Chỉnh sửa">&#xE254;</i></a>
+                            <a asp-action="Delete" asp-route-id="@u.UserId" class="delete" onclick="return confirm('Bạn có chắc muốn xóa không?');">
+                                <i class="material-icons" title="Xóa">&#xE872;</i>
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <div class="clearfix">
+            <ul class="pagination">
+                @Html.PagedListPager(Model, page => Url.Action("Index", new { pageNumber = page }))
+            </ul>
+        </div>
+    </div>
+</div>
